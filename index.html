@@ -17,8 +17,8 @@ main{max-width:850px;margin:28px auto;padding:0 18px;display:grid;grid-template-
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 /* À remplacer par les informations publiques du projet Supabase */
-const SUPABASE_URL = "COLLER_ICI_URL_SUPABASE";
-const SUPABASE_ANON_KEY = "COLLER_ICI_CLE_ANON_PUBLIQUE";
+const SUPABASE_URL = "https://jewqzkvpawvgouqrykgj.supabase.com";
+const SUPABASE_ANON_KEY = "sb_publishable_MEhGt3-yRwpmaNhAkgrGfw_mccA6g8U";
 const app=document.getElementById('app');let db=null;
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function message(t,type=''){let n=document.getElementById('notice');if(n){n.textContent=t;n.className='notice '+type;n.classList.remove('hidden')}}
